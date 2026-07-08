@@ -3,9 +3,9 @@
 # Análisis y Pronóstico de la Serie de Tiempo AirPassengers
 
 ## 📖 Descripción del Proyecto
-Este repositorio contiene el desarrollo completo de un trabajo aplicado de **Series de Tiempo**, utilizando el clásico conjunto de datos **AirPassengers**. El objetivo es realizar un análisis exploratorio, estabilizar la varianza, evaluar la estacionariedad, ajustar un modelo ARIMA estacional y generar pronósticos para los próximos 4 períodos (meses).
+Este repositorio contiene el desarrollo completo de un trabajo aplicado de **Series de Tiempo**, utilizando el  conjunto de datos **AirPassengers**. El objetivo es realizar un análisis exploratorio, estabilizar la varianza, evaluar la estacionariedad, ajustar un modelo ARIMA estacional y generar pronósticos para los próximos 4 períodos (meses).
 
-El proyecto fue desarrollado como parte de un trabajo académico en la Universidad de Antioquia (Facultad de Ciencias Exactas y Naturales, Instituto de Matemáticas) y está escrito íntegramente en **R**.
+El proyecto fue desarrollado como parte de un trabajo académico en la Universidad de Antioquia (Facultad de Ciencias Exactas y Naturales, Instituto de Matemáticas) y está escrito íntegramente en **Python**.
 
 ## 📊 Fuente de los Datos
 - **Dataset:** AirPassengers
